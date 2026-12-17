@@ -1,5 +1,7 @@
 # ML Convertor
 
+📖 **Batafsil maqola (o'zbekcha):** [ML Convertor: hujjatni begona saytga yuklamasdan PDF qilish](https://blog.abdusoft.uz/ml-convertor-offlayn-hujjat-konvertori)
+
 Office hujjatlarini boshqa formatga o'giradigan buyruq satri vositasi — hech qayerga yuklamasdan.
 
 ```bash
